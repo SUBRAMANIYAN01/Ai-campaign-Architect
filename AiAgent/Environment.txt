@@ -1,0 +1,11 @@
+openai
+python-dotenv
+google-generativeai
+requests
+moviepy
+pillow
+numpy
+google-genai
+
+
+openai
